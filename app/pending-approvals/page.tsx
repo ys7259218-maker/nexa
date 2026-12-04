@@ -10,7 +10,7 @@ import { maskWhatsAppId } from "@/lib/conversations";
 import { previewBody } from "@/lib/outboundHistory";
 import { listPendingApprovals, type PendingApproval } from "@/lib/pendingApprovals";
 
-export const metadata: Metadata = { title: "Pending approvals | Nexa AI" };
+export const metadata: Metadata = { title: "Pending approvals | DEXYBOR AI" };
 
 function formatDate(value: string): string {
   return new Intl.DateTimeFormat("en", { dateStyle: "medium", timeStyle: "short" }).format(

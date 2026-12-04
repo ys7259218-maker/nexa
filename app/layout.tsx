@@ -2,7 +2,7 @@ import "./globals.css";
 import type { Metadata, Viewport } from "next";
 
 export const metadata: Metadata = {
-  title: "Nexa AI",
+  title: "DEXYBOR AI",
   description: "Build and manage AI employees for your business.",
 };
 

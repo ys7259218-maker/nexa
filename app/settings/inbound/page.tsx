@@ -4,7 +4,7 @@ import AppLayout from "@/components/layout/AppLayout";
 import Card from "@/components/ui/Card";
 import { requireAuthenticatedUser } from "@/lib/auth";
 
-export const metadata: Metadata = { title: "Inbound readiness | Nexa AI" };
+export const metadata: Metadata = { title: "Inbound readiness | DEXYBOR AI" };
 
 const baseUrl = process.env.NEXT_PUBLIC_SITE_URL
   ?? (process.env.VERCEL_URL ? `https://${process.env.VERCEL_URL}` : "");

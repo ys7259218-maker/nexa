@@ -23,7 +23,7 @@ export function WelcomeScreen({
           marginBottom: "12px",
         }}
       >
-        Welcome to Nexa
+        Welcome to DEXYBOR
       </h1>
 
       <p
@@ -58,7 +58,7 @@ export function BusinessDescriptionScreen({
 
   return (
     <div>
-      <h2>Tell Nexa about your business</h2>
+      <h2>Tell DEXYBOR about your business</h2>
 
       <textarea
         value={value}
@@ -103,7 +103,7 @@ export function CapabilitiesScreen({
 
   return (
     <div>
-      <h2>What would you like Nexa to handle?</h2>
+      <h2>What would you like DEXYBOR to handle?</h2>
 
       <p style={{ color: "#999", fontSize: "13px", lineHeight: 1.5, marginBottom: "18px" }}>
         Planning preview only. Selecting an item does not enable it. WhatsApp inbound has a
@@ -150,7 +150,7 @@ export function ReadyScreen({
 
       <h2>Your plan is ready</h2>
 
-      <p>Nexa has enough information to guide your setup.</p>
+      <p>DEXYBOR has enough information to guide your setup.</p>
 
       <p>Create a secure account to build and configure the real AI Employee.</p>
 

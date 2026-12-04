@@ -73,7 +73,7 @@ export default function SignupForm() {
       </h1>
 
       <p className="text-zinc-400 mb-6">
-        Create your Nexa account
+        Create your DEXYBOR account
       </p>
 
       <form

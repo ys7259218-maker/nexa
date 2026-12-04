@@ -9,7 +9,7 @@ import {
   type DeliveryStage,
 } from "@/lib/deliveryFunnel";
 
-export const metadata: Metadata = { title: "Delivery funnel | Nexa AI" };
+export const metadata: Metadata = { title: "Delivery funnel | DEXYBOR AI" };
 
 const STAGE_ORDER: DeliveryStage[] = ["sent", "delivered", "read", "failed"];
 

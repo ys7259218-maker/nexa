@@ -61,13 +61,13 @@ export default function KnowledgeSourceRegistry({ employeeId, initialSources, in
     setBusy(false);
     if (result.error || !result.data) return setMessage({ type: "error", text: result.error ?? "Could not record this manual review." });
     setSources((current) => current.map((item) => item.id === source.id ? result.data! : item));
-    setMessage({ type: "success", text: "Manual metadata review recorded. Nexa did not open or verify the source content." });
+    setMessage({ type: "success", text: "Manual metadata review recorded. DEXYBOR did not open or verify the source content." });
   }
 
   return <div className="space-y-6">
     <Card className="space-y-5 border-amber-900/60 bg-amber-950/10">
       <h2 className="text-2xl font-bold">Reference metadata only</h2>
-      <p className="max-w-3xl text-zinc-300">Nexa saves only the website address or the PDF/TXT file metadata you type here. It does not upload a file, visit or crawl a website, download content, parse text, create embeddings, or use these references in AI replies.</p>
+      <p className="max-w-3xl text-zinc-300">DEXYBOR saves only the website address or the PDF/TXT file metadata you type here. It does not upload a file, visit or crawl a website, download content, parse text, create embeddings, or use these references in AI replies.</p>
     </Card>
     <Card className="space-y-5">
       <div><h2 className="text-2xl font-bold">Add a source reference</h2><p className="mt-1 text-zinc-400">Public HTTPS websites and metadata for PDF or plain-text files are supported.</p></div>

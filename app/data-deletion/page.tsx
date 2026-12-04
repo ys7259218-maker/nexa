@@ -1,17 +1,17 @@
 import type { Metadata } from "next";
 import { LegalPage } from "../../components/LegalPage";
 
-export const metadata: Metadata = { title: "Data Deletion | Nexa AI" };
+export const metadata: Metadata = { title: "Data Deletion | DEXYBOR AI" };
 
 export default function DataDeletionPage() {
   return (
     <LegalPage title="Data Deletion Instructions" updated="24 August 2026">
-      <p>You can request deletion of information associated with your Nexa AI account.</p>
+      <p>You can request deletion of information associated with your DEXYBOR AI account.</p>
       <section>
         <h2>How to request deletion</h2>
         <ul>
-          <li>Email <a href="mailto:ys7259218@gmail.com?subject=Nexa%20data%20deletion%20request">ys7259218@gmail.com</a> from the email address used for your Nexa account.</li>
-          <li>Use the subject “Nexa data deletion request”.</li>
+          <li>Email <a href="mailto:ys7259218@gmail.com?subject=DEXYBOR%20data%20deletion%20request">ys7259218@gmail.com</a> from the email address used for your DEXYBOR account.</li>
+          <li>Use the subject “DEXYBOR data deletion request”.</li>
           <li>Do not include passwords, access tokens, PINs, or customer message contents.</li>
         </ul>
       </section>

@@ -1,9 +1,9 @@
-# Nexa master blueprint
+# DEXYBOR master blueprint
 
 Status: living product and engineering plan  
 North star: build a trustworthy, globally useful AI Business OS that helps a business owner configure AI employees, handle communication, and automate work while retaining control of data and actions.
 
-This blueprint operates under `docs/NEXA_VISION_AND_SAFETY.md`. The safety contract wins if any roadmap item conflicts with it. Development always continues from this repository; Nexa is not rebuilt from scratch.
+This blueprint operates under `docs/NEXA_VISION_AND_SAFETY.md`. The safety contract wins if any roadmap item conflicts with it. Development always continues from this repository; DEXYBOR is not rebuilt from scratch.
 
 Execution ownership is defined in `docs/NEXA_DEVELOPMENT_TEAM.md`: Codex is the sole controller and reviewer. The former CEO-plus-six-agent structure is retired; approved apps may receive only bounded, secret-free helper packets.
 
@@ -22,7 +22,7 @@ Legend:
 | Existing GitHub repository preserved | ✅ | Development continues from the same `main` branch; no rebuild |
 | Master vision and safety contract | ✅ | Permanent rules documented and linked in the handoff |
 | Master product/engineering blueprint | ✅ | Product, architecture, phases, gates, and measures documented here |
-| Dark premium Nexa design foundation | ✅ | Existing visual direction preserved across current surfaces |
+| Dark premium DEXYBOR design foundation | ✅ | Existing visual direction preserved across current surfaces |
 | Environment placeholder documentation | ✅ | `.env.example` contains placeholders; real secrets stay uncommitted |
 | Lint, typecheck, unit-test, and build gates | ✅ | Latest integrated `main` passes 554 unit/static tests, typecheck, lint, and the production build |
 | Dependency vulnerability audit | ✅ | Latest `npm audit` reports zero known vulnerabilities |
@@ -124,7 +124,7 @@ Legend:
 
 ### Exact position
 
-Nexa has completed the safe **Phase 0 closed-beta production foundation**: guarded deployment, live RLS verification, monitoring checks, rollback evidence, and decrypt-tested off-device recovery are in place. Phase 1's workspace cutover, roles, lifecycle, activation evidence, audit history, kill switches, migrations, and isolation proof are implemented; rollout flags remain intentionally off, while invitations, MFA, and session/device management remain future product work.
+DEXYBOR has completed the safe **Phase 0 closed-beta production foundation**: guarded deployment, live RLS verification, monitoring checks, rollback evidence, and decrypt-tested off-device recovery are in place. Phase 1's workspace cutover, roles, lifecycle, activation evidence, audit history, kill switches, migrations, and isolation proof are implemented; rollout flags remain intentionally off, while invitations, MFA, and session/device management remain future product work.
 
 ```text
 Phase 0  Stable foundation          ✅ Closed-beta production and recovery verified
@@ -146,7 +146,7 @@ Phase 6  Ecosystem and scale        ❌ Not started
 
 ## 1. Product promise
 
-Nexa should let a business owner move through one clear loop:
+DEXYBOR should let a business owner move through one clear loop:
 
 1. Create an account and business workspace.
 2. Configure an AI employee for a specific role.
@@ -155,7 +155,7 @@ Nexa should let a business owner move through one clear loop:
 5. Review conversations, approvals, outcomes, and performance.
 6. Improve the employee without losing history, ownership, or control.
 
-Nexa must never pretend that an integration, employee, message, booking, payment, or metric is active when it is not. Empty, pending, blocked, and failed are valid product states.
+DEXYBOR must never pretend that an integration, employee, message, booking, payment, or metric is active when it is not. Empty, pending, blocked, and failed are valid product states.
 
 ## 2. Product pillars
 
@@ -183,7 +183,7 @@ The dashboard reports real data only: demand, response times, resolution, handof
 
 ### Public experience
 
-- Premium dark Nexa identity, fast landing experience, clear value, honest product state.
+- Premium dark DEXYBOR identity, fast landing experience, clear value, honest product state.
 - Preview onboarding may demonstrate configuration but does not claim deployment or retain sensitive data.
 - Legal, privacy, deletion, and security information remains accessible before signup.
 
@@ -414,6 +414,6 @@ Before adding a feature, answer:
 3. Can it create a message, money movement, booking, order, or other consequence?
 4. What happens when input, AI, database, or provider fails?
 5. How is it tested, monitored, stopped, rolled back, and deleted?
-6. Does it strengthen Nexa's shared platform or create an isolated demo?
+6. Does it strengthen DEXYBOR's shared platform or create an isolated demo?
 
 If these answers are unclear, the feature stays in design or test mode.

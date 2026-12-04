@@ -47,7 +47,7 @@ Read-only audit on 2026-11-14, followed by local verification on 2026-11-15 (`np
 
 ## Public landing page + verifiable-domain readiness for Google OAuth (2026-10-04)
 
-- `app/page.tsx` is now a public, unauthenticated landing page (no login wall) that explains what Nexa AI does, names the `calendar.events.owned` scope, spells out how Google Calendar data is used, and links Privacy Policy, Terms, and Data Deletion. `/` was never in the `proxy.ts` matcher, so it is genuinely reachable without a session. The onboarding flow moved to `app/welcome/page.tsx` so no existing flow was lost.
+- `app/page.tsx` is now a public, unauthenticated landing page (no login wall) that explains what DEXYBOR AI does, names the `calendar.events.owned` scope, spells out how Google Calendar data is used, and links Privacy Policy, Terms, and Data Deletion. `/` was never in the `proxy.ts` matcher, so it is genuinely reachable without a session. The onboarding flow moved to `app/welcome/page.tsx` so no existing flow was lost.
 - `app/privacy-policy/page.tsx` now discloses Google Calendar data: what is collected, the single scope requested, per-user consent and revocation, encrypted server-side storage behind role-based access, and that it is not shared with third parties. This disclosure is required for OAuth verification.
 - Verification blocker found and documented: Google rejects `*.vercel.app` consent-screen home pages because the top-level domain cannot be ownership-verified via Search Console, and it rejects home pages that sit behind a login. A registrable domain (`nexaaicom.website`) is now attached to the Vercel production project with apex `A 76.76.21.21` and `www CNAME cname.vercel-dns.com`. Still required: Search Console ownership verification, then repointing the Google Auth Platform branding home page, privacy policy, terms, and authorized domain to the new domain, then resubmission.
 - 1 unit test added (`lib/uiContracts.test.ts`) locking the landing page as public, linked to the legal pages, and naming the Calendar scope. (679 unit tests passing after CI); run `npm run check` at the pushed head to verify.
@@ -180,7 +180,7 @@ Read-only audit on 2026-11-14, followed by local verification on 2026-11-15 (`np
 - CI test-count requirement: (559 unit tests passing is required before this branch can merge; this line records the expected branch gate, not a completed run). The 554-test checkpoint below remains the last verified `main` result.
 - Keep all production flags unchanged. Review branch checks and diff before a separate merge decision.
 
-# Nexa handoff
+# DEXYBOR handoff
 
 ## CURRENT STATUS — 2026-09-22
 

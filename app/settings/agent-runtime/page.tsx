@@ -8,7 +8,7 @@ import type { AgentTaskSummary } from "@/lib/agent/types";
 import { requireAuthenticatedUser } from "@/lib/auth";
 import { createSupabaseServerClient } from "@/lib/supabase/server";
 
-export const metadata: Metadata = { title: "Agent runtime | Nexa AI" };
+export const metadata: Metadata = { title: "Agent runtime | DEXYBOR AI" };
 
 const STATE_CHIP: Record<AgentTaskSummary["state"], string> = {
   INTAKE: "bg-zinc-700/40 text-zinc-300",

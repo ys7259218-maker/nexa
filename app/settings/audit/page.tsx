@@ -14,7 +14,7 @@ import {
 } from "@/lib/auditEvents";
 import { createSupabaseServerClient } from "@/lib/supabase/server";
 
-export const metadata: Metadata = { title: "Audit log | Nexa AI" };
+export const metadata: Metadata = { title: "Audit log | DEXYBOR AI" };
 
 type AuditLogPageProps = {
   searchParams: Promise<{ entity?: string }>;

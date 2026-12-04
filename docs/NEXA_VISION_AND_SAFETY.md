@@ -1,12 +1,12 @@
-# Nexa vision and safety contract
+# DEXYBOR vision and safety contract
 
-This document is a permanent development constraint for Nexa. Read it before making product, architecture, security, deployment, or integration changes.
+This document is a permanent development constraint for DEXYBOR. Read it before making product, architecture, security, deployment, or integration changes.
 
 ## Product vision
 
-Nexa is a trustworthy AI Business OS that helps an account owner configure AI employees, manage business communications, and automate work without losing control of customer data or business operations.
+DEXYBOR is a trustworthy AI Business OS that helps an account owner configure AI employees, manage business communications, and automate work without losing control of customer data or business operations.
 
-Development must continue from this repository. Preserve working behavior and the established dark, premium Nexa experience. Add real functionality incrementally, with honest empty/error states instead of fabricated data or misleading readiness indicators.
+Development must continue from this repository. Preserve working behavior and the established dark, premium DEXYBOR experience. Add real functionality incrementally, with honest empty/error states instead of fabricated data or misleading readiness indicators.
 
 ## Non-negotiable safety rules
 
@@ -27,7 +27,7 @@ Development must continue from this repository. Preserve working behavior and th
 
 ## Security reality
 
-No internet-connected product can honestly be guaranteed 100% unbreakable. Nexa therefore uses defence in depth: authentication, RLS, signed webhooks, input validation, least privilege, idempotency, feature flags, tests, audits, monitoring, backups, and documented recovery procedures. Security claims must remain accurate and evidence-based.
+No internet-connected product can honestly be guaranteed 100% unbreakable. DEXYBOR therefore uses defence in depth: authentication, RLS, signed webhooks, input validation, least privilege, idempotency, feature flags, tests, audits, monitoring, backups, and documented recovery procedures. Security claims must remain accurate and evidence-based.
 
 ## Decision rule
 

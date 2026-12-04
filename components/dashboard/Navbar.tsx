@@ -11,7 +11,7 @@ export default function Navbar() {
   return (
     <header className="flex min-h-18 flex-wrap items-center justify-between gap-3 border-b border-zinc-800 bg-zinc-950 px-4 py-3 sm:px-8">
       <p className="m-0 text-sm text-zinc-400">
-        Nexa control center · protected workspace
+        DEXYBOR control center · protected workspace
       </p>
 
       <nav

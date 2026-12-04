@@ -1,4 +1,4 @@
-# Nexa development operating model
+# DEXYBOR development operating model
 
 Status: single-controller model active from 27 August 2026.
 
@@ -41,7 +41,7 @@ Human objective
 
 ## Non-negotiable rules
 
-- The existing GitHub repository remains the single source of truth; Nexa is never rebuilt elsewhere.
+- The existing GitHub repository remains the single source of truth; DEXYBOR is never rebuilt elsewhere.
 - Safe defaults and database/server authorization override UI behavior.
 - No production database change, deployment, provider change, payment, outbound message, or destructive operation is implied by a code commit.
 - Database migrations are additive, reviewed, rollout-gated, backed up, and tested with two synthetic accounts before enablement.

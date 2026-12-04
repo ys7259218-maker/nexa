@@ -21,7 +21,7 @@ function CreateEmployeeLink() {
   );
 }
 
-export const metadata: Metadata = { title: "AI Employees | Nexa AI" };
+export const metadata: Metadata = { title: "AI Employees | DEXYBOR AI" };
 
 export default async function AIEmployeesPage() {
   const user = await requireAuthenticatedUser();

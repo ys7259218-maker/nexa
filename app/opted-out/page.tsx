@@ -11,7 +11,7 @@ import {
   type OptedOutCustomer,
 } from "@/lib/optedOutCustomers";
 
-export const metadata: Metadata = { title: "Opted-out customers | Nexa AI" };
+export const metadata: Metadata = { title: "Opted-out customers | DEXYBOR AI" };
 
 function formatDate(value: string | null): string {
   if (!value) return "—";

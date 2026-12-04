@@ -6,7 +6,7 @@ import { requireAuthenticatedUser } from "@/lib/auth";
 import { getNotifications, type NotificationItem } from "@/lib/notifications";
 import { createSupabaseServerClient } from "@/lib/supabase/server";
 
-export const metadata: Metadata = { title: "Notifications | Nexa AI" };
+export const metadata: Metadata = { title: "Notifications | DEXYBOR AI" };
 
 const TONE_CLASS: Record<NotificationItem["tone"], string> = {
   danger: "bg-rose-400",

@@ -70,7 +70,7 @@ export default function DashboardHeader({ userEmail, notificationCount = 0 }: Da
 
         <form
           role="search"
-          aria-label="Search Nexa workspace"
+          aria-label="Search DEXYBOR workspace"
           action="/search"
           method="get"
           className="flex items-center gap-2 rounded-xl border border-zinc-800 bg-zinc-900 px-4 py-2"

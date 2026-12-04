@@ -9,7 +9,7 @@ import { isValidSandboxEmployeeId } from "@/lib/employeeSandbox";
 import { getAIEmployee, type AIEmployee } from "@/lib/aiEmployees";
 import { createSupabaseServerClient } from "@/lib/supabase/server";
 
-export const metadata: Metadata = { title: "Test AI Employee | Nexa AI" };
+export const metadata: Metadata = { title: "Test AI Employee | DEXYBOR AI" };
 
 export default async function AIEmployeeTestPage({
   params,

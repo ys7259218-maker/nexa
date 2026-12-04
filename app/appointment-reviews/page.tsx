@@ -11,7 +11,7 @@ import { listAppointmentReviewDecisions } from "@/lib/actions/appointmentReviewH
 import { canQueueAppointmentReview } from "@/lib/actions/reviewRouteGate";
 import AppointmentReviewDecisionButtons from "@/components/appointments/AppointmentReviewDecisionButtons";
 
-export const metadata: Metadata = { title: "Appointment requests | Nexa AI" };
+export const metadata: Metadata = { title: "Appointment requests | DEXYBOR AI" };
 export const dynamic = "force-dynamic";
 
 export default async function AppointmentReviewInboxPage() {

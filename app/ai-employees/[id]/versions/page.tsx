@@ -13,7 +13,7 @@ import {
 } from "@/lib/employeeVersions";
 import { createSupabaseServerClient } from "@/lib/supabase/server";
 
-export const metadata: Metadata = { title: "Version History | Nexa AI" };
+export const metadata: Metadata = { title: "Version History | DEXYBOR AI" };
 
 export default async function EmployeeVersionsPage({
   params,

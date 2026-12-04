@@ -15,7 +15,7 @@ import {
 import { requireAuthenticatedUser } from "@/lib/auth";
 import { createSupabaseServerClient } from "@/lib/supabase/server";
 
-export const metadata: Metadata = { title: "Agent task detail | Nexa AI" };
+export const metadata: Metadata = { title: "Agent task detail | DEXYBOR AI" };
 
 function statusCard(title: string, lines: readonly string[]) {
   return (

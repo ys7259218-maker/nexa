@@ -1,6 +1,6 @@
-# Nexa Development Operating System
+# DEXYBOR Development Operating System
 
-This document is the durable operating contract for Nexa development. GitHub is the master source of truth; work continues from this repository and is never rebuilt from chat history or a temporary workspace.
+This document is the durable operating contract for DEXYBOR development. GitHub is the master source of truth; work continues from this repository and is never rebuilt from chat history or a temporary workspace.
 
 ## Roles
 
@@ -10,9 +10,9 @@ This document is the durable operating contract for Nexa development. GitHub is 
 - **GitHub — master source of truth:** only reviewed, verified work represented in GitHub is durable project state.
 - **Supabase — database, authentication, and RLS:** changes use reviewed migrations and dedicated test environments, never uncontrolled production writes.
 - **Vercel — deployment; Playwright — end-to-end tests; Sentry — error monitoring.**
-- **Nexa AI Engine and channels:** core business logic with WhatsApp, calls, and later channels behind safe runtime boundaries.
+- **DEXYBOR AI Engine and channels:** core business logic with WhatsApp, calls, and later channels behind safe runtime boundaries.
 
-PostHog and Langfuse are introduced only when real customers make product analytics and AI tracing necessary. Google Cloud, Zoho, and Odoo remain future options that require a concrete Nexa need.
+PostHog and Langfuse are introduced only when real customers make product analytics and AI tracing necessary. Google Cloud, Zoho, and Odoo remain future options that require a concrete DEXYBOR need.
 
 ## Safe delivery pipeline
 
@@ -31,11 +31,11 @@ Do not experiment directly on production. Coding tools do not receive production
 
 ## Source-sharing and secret boundary
 
-Secret-free private Nexa source is authorized for bounded OpenCode implementation and Kimi review. Never share or commit `.env`, `.env.local`, API keys, access tokens, service-role keys, passwords, private credentials, customer data, production secrets, or raw production payloads. Before sharing source with an external coding/review tool, inspect the selected files and exclude local environment files and generated secret material.
+Secret-free private DEXYBOR source is authorized for bounded OpenCode implementation and Kimi review. Never share or commit `.env`, `.env.local`, API keys, access tokens, service-role keys, passwords, private credentials, customer data, production secrets, or raw production payloads. Before sharing source with an external coding/review tool, inspect the selected files and exclude local environment files and generated secret material.
 
 ## Efficient mode
 
-Maximize useful Nexa progress without reducing engineering quality:
+Maximize useful DEXYBOR progress without reducing engineering quality:
 
 - keep routine reporting concise and use repository documentation as durable memory;
 - patch small areas instead of regenerating whole files;
@@ -46,11 +46,11 @@ Maximize useful Nexa progress without reducing engineering quality:
 
 ## External blockers
 
-External failures such as Meta WhatsApp phone registration are isolated. Outbound behavior remains safely disabled while unrelated Nexa development continues with mocks and dedicated test environments.
+External failures such as Meta WhatsApp phone registration are isolated. Outbound behavior remains safely disabled while unrelated DEXYBOR development continues with mocks and dedicated test environments.
 
 ## Product principle
 
-Nexa is a globally scalable, multi-tenant AI business-agent platform. Major work must solve a real business problem and prioritize reliability, security, real AI actions, automation, tenant isolation, scalability, maintainability, and customer value over decorative features.
+DEXYBOR is a globally scalable, multi-tenant AI business-agent platform. Major work must solve a real business problem and prioritize reliability, security, real AI actions, automation, tenant isolation, scalability, maintainability, and customer value over decorative features.
 
 ## Progress reporting
 

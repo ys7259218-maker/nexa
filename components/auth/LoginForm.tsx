@@ -61,7 +61,7 @@ export default function LoginForm({ initialNotice = "" }: { initialNotice?: stri
       </h1>
 
       <p className="text-zinc-400 mb-6">
-        Login to your Nexa account
+        Login to your DEXYBOR account
       </p>
 
       <form onSubmit={handleLogin} className="space-y-4" aria-busy={loading}>
@@ -126,7 +126,7 @@ export default function LoginForm({ initialNotice = "" }: { initialNotice?: stri
       </form>
 
       <p className="mt-5 text-sm text-zinc-400">
-        New to Nexa?{" "}
+        New to DEXYBOR?{" "}
         <Link href="/signup" className="text-cyan-400 hover:text-cyan-300">
           Create an account
         </Link>

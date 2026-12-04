@@ -1,6 +1,6 @@
-# Nexa disaster recovery and new-PC runbook
+# DEXYBOR disaster recovery and new-PC runbook
 
-This runbook makes Nexa recoverable without the old computer. It separates code, hosted configuration, production data, and account credentials so that losing Windows or the device does not become a single point of failure.
+This runbook makes DEXYBOR recoverable without the old computer. It separates code, hosted configuration, production data, and account credentials so that losing Windows or the device does not become a single point of failure.
 
 Never commit or sync a plaintext database backup. Never put a password, token, database URL, recovery code, or encryption key in Git, chat, command arguments, logs, screenshots, or this runbook.
 
@@ -37,7 +37,7 @@ The production Supabase project reference is `nkxhlugrprdtqyqcahfx`. The staging
 3. Restore GitHub access through the owner's password manager and MFA recovery process. Clone the repository and check out the approved commit or tag. Do not copy an old `.env` file from an untrusted disk.
 4. Sign in to Vercel and Supabase interactively. Re-link the existing projects; do not create replacement production projects unless the owner explicitly approves that recovery decision.
 5. Download the encrypted recovery archive. Verify its outer checksum if one was recorded, decrypt it locally with an interactive prompt or private key, then run `scripts/verifyRecoveryBundle.ps1`.
-6. Prepare an isolated local Supabase stack whose Postgres major version and Auth/Storage schema match the target platform. Restore schema, the single Nexa-owned `auth.users` trigger, non-empty data, and migration history. Require all checks in `RESTORE_VERIFIED.txt` to pass before any hosted restore.
+6. Prepare an isolated local Supabase stack whose Postgres major version and Auth/Storage schema match the target platform. Restore schema, the single DEXYBOR-owned `auth.users` trigger, non-empty data, and migration history. Require all checks in `RESTORE_VERIFIED.txt` to pass before any hosted restore.
 7. For a hosted disaster recovery, create or select the approved target, confirm an additional backup exists, and have the authorized production operator perform the restore. Never overwrite a reachable production database without explicit owner approval.
 8. Link Vercel to the existing project. Re-enter secret values from the password manager through provider-protected input; never paste them into source files or shell arguments.
 9. Before deploying, require the production build guard: dedicated production Supabase URL, `PRODUCTION_RELEASE_APPROVED` exact approved value, `AI_PROVIDER=mock`, `WHATSAPP_OUTBOUND_ENABLED=false`, and every rollout/beta/outbound flag false.
@@ -49,7 +49,7 @@ The production Supabase project reference is `nkxhlugrprdtqyqcahfx`. The staging
 - Repository HEAD and `origin/main` match the approved full Git SHA; worktree is clean.
 - GitHub CI is successful for that exact SHA.
 - Backup and recovery manifests have zero checksum mismatches.
-- Local restore verifies migration count, selected row counts, auth-user parity, public table/policy/RLS counts, and exactly one Nexa signup trigger.
+- Local restore verifies migration count, selected row counts, auth-user parity, public table/policy/RLS counts, and exactly one DEXYBOR signup trigger.
 - No plaintext backup exists in Git, OneDrive/Dropbox/Drive, tickets, chat, or build artifacts.
 - Candidate deployment is READY; `/api/health` returns exact ready JSON with `no-store`; public safe routes load; recent error logs are clean.
 - Rollback deployment identity and health are recorded before promotion.
