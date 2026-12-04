@@ -10,7 +10,7 @@ import { readCalendarConnectionStatus } from "@/lib/server/googleCalendarStore";
 import { getCurrentWorkspace } from "@/lib/workspaces";
 import { listTeamMembers, maskMemberId } from "@/lib/teamMembers";
 
-export const metadata: Metadata = { title: "Team Settings | Nexa AI" };
+export const metadata: Metadata = { title: "Team Settings | DEXYBOR AI" };
 
 export default async function TeamSettingsPage({
   searchParams,
@@ -43,7 +43,7 @@ export default async function TeamSettingsPage({
         <div>
           <h1 className="text-4xl font-bold">Team settings</h1>
           <p className="mt-2 text-zinc-400">
-            {workspaceResult?.data ? `${workspaceResult.data.name} · role-based access` : "Nexa control center"}
+            {workspaceResult?.data ? `${workspaceResult.data.name} · role-based access` : "DEXYBOR control center"}
           </p>
         </div>
 

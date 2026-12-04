@@ -84,7 +84,7 @@ export default function PhoneSetup({ employee }: PhoneSetupProps) {
           Save phone and routing metadata for future telephony setup.
         </p>
         <p className="mt-3 rounded-lg border border-amber-800/60 bg-amber-950/30 p-3 text-sm text-amber-200">
-          Metadata only: Nexa cannot place, receive, forward, or route calls yet.
+          Metadata only: DEXYBOR cannot place, receive, forward, or route calls yet.
         </p>
       </div>
 

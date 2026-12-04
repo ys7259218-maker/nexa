@@ -1,4 +1,4 @@
-# Nexa operations runbook
+# DEXYBOR operations runbook
 
 This runbook covers safe preview and production operations. It does not authorize a deployment, migration, provider change, or outbound message. The public `GET /api/health` endpoint is a shallow application-process readiness check only. A `200` response with `{"status":"ready"}` means the web process can serve requests; it does not prove that Supabase, WhatsApp, OpenAI, migrations, backups, or outbound delivery are ready.
 

@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Page Not Found | Nexa AI",
+  title: "Page Not Found | DEXYBOR AI",
 };
 
 export default function NotFound() {
@@ -24,7 +24,7 @@ export default function NotFound() {
         href="/"
         className="mt-8 rounded-xl bg-cyan-500 px-6 py-3 font-semibold text-black transition hover:bg-cyan-400"
       >
-        Back to Nexa
+        Back to DEXYBOR
       </Link>
     </main>
   );

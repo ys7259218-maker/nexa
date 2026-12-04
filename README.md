@@ -1,6 +1,6 @@
-# Nexa AI
+# DEXYBOR AI
 
-Nexa is an early-stage Next.js application for onboarding a business, managing AI employees, and connecting communication channels. The current repository contains a working UI prototype, Supabase email/password authentication, a Supabase-backed AI employee creation screen, and a secured WhatsApp webhook boundary.
+DEXYBOR is an early-stage Next.js application for onboarding a business, managing AI employees, and connecting communication channels. The current repository contains a working UI prototype, Supabase email/password authentication, a Supabase-backed AI employee creation screen, and a secured WhatsApp webhook boundary.
 
 ## Local setup
 
@@ -65,10 +65,10 @@ Limitations: these checks are deliberately secret-free and do not cover authenti
 
 ## Setup and operations
 
-- [Nexa development operating system](docs/NEXA_DEVELOPMENT_OPERATING_SYSTEM.md)
-- [Nexa vision and safety contract](docs/NEXA_VISION_AND_SAFETY.md)
-- [Nexa master blueprint](docs/NEXA_MASTER_BLUEPRINT.md)
-- [Nexa development team charter](docs/NEXA_DEVELOPMENT_TEAM.md)
+- [DEXYBOR development operating system](docs/NEXA_DEVELOPMENT_OPERATING_SYSTEM.md)
+- [DEXYBOR vision and safety contract](docs/NEXA_VISION_AND_SAFETY.md)
+- [DEXYBOR master blueprint](docs/NEXA_MASTER_BLUEPRINT.md)
+- [DEXYBOR development team charter](docs/NEXA_DEVELOPMENT_TEAM.md)
 - [Supabase schema and RLS](docs/SUPABASE_SETUP.md)
 - [Knowledge Source Registry v1](docs/KNOWLEDGE_SOURCE_REGISTRY_V1.md)
 - [Knowledge Source Registry v1.1 manual freshness and deletion receipts](docs/KNOWLEDGE_SOURCE_FRESHNESS_V1.md)

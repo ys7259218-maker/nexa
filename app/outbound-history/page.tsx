@@ -14,7 +14,7 @@ import {
   type OutboundTemplateFilter,
 } from "@/lib/outboundHistory";
 
-export const metadata: Metadata = { title: "Outbound history | Nexa AI" };
+export const metadata: Metadata = { title: "Outbound history | DEXYBOR AI" };
 
 type OutboundHistoryPageProps = {
   searchParams: Promise<{ status?: string; template?: string }>;

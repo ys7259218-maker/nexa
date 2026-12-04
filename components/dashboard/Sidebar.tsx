@@ -137,7 +137,7 @@ export default function Sidebar() {
       <div className="mb-4 lg:mb-10">
 
         <p className="text-3xl font-bold text-cyan-400">
-          Nexa
+          DEXYBOR
         </p>
 
         <p className="text-zinc-500 text-sm mt-1">

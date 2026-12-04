@@ -7,7 +7,7 @@ import { listIssueReports } from "@/lib/issueReports";
 import { createSupabaseServerClient } from "@/lib/supabase/server";
 import { getCurrentWorkspace } from "@/lib/workspaces";
 
-export const metadata: Metadata = { title: "Issue Reporting | Nexa AI" };
+export const metadata: Metadata = { title: "Issue Reporting | DEXYBOR AI" };
 
 export default async function IssueReportingPage() {
   await requireAuthenticatedUser();

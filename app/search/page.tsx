@@ -12,7 +12,7 @@ type SearchPageProps = {
   searchParams: Promise<{ q?: string | string[] }>;
 };
 
-export const metadata: Metadata = { title: "Search | Nexa AI" };
+export const metadata: Metadata = { title: "Search | DEXYBOR AI" };
 
 function readQuery(value: string | string[] | undefined): string {
   return Array.isArray(value) ? (value[0] ?? "") : (value ?? "");
@@ -58,7 +58,7 @@ export default async function SearchPage({ searchParams }: SearchPageProps) {
         <Card>
           <form
             role="search"
-            aria-label="Search Nexa workspace"
+            aria-label="Search DEXYBOR workspace"
             action="/search"
             method="get"
             className="flex flex-col gap-3 sm:flex-row"

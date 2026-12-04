@@ -84,7 +84,7 @@ export default function KnowledgeBase({ employee }: KnowledgeBaseProps) {
           Save source references and notes for future knowledge ingestion.
         </p>
         <p className="mt-3 rounded-lg border border-amber-800/60 bg-amber-950/30 p-3 text-sm text-amber-200">
-          Metadata only: Nexa does not crawl, upload, index, or retrieve these sources yet.
+          Metadata only: DEXYBOR does not crawl, upload, index, or retrieve these sources yet.
         </p>
         <Link
           href={`/ai-employees/${employee.id}/knowledge/sources`}

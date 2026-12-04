@@ -11,7 +11,7 @@ import { maskWhatsAppId } from "@/lib/conversations";
 import { previewBody } from "@/lib/outboundHistory";
 import { listFailedSends, type FailedSend } from "@/lib/failedSends";
 
-export const metadata: Metadata = { title: "Failed sends | Nexa AI" };
+export const metadata: Metadata = { title: "Failed sends | DEXYBOR AI" };
 
 function formatDate(value: string): string {
   return new Intl.DateTimeFormat("en", { dateStyle: "medium", timeStyle: "short" }).format(

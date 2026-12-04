@@ -1,4 +1,4 @@
-# Nexa project recap
+# DEXYBOR project recap
 
 > **Historical snapshot.** This recap captures the project state at the time it was last updated and is not kept in lockstep with later releases. Tooling versions recorded here (for example, the Supabase CLI pin) may be superseded; treat `package.json` and the living operational docs (`README.md`, `docs/SUPABASE_LOCAL_TESTING.md`, `docs/OPERATIONS_RUNBOOK.md`) as current.
 
@@ -69,7 +69,7 @@ All four app surfaces under `/dashboard` and `/ai-employees` are protected twice
 ## Stabilization completed in code (Knowledge v0 slice)
 
 - Added structured per-employee `note` and `faq` records with bounded title/question/content fields, explicit draft/verified state, composite workspace/employee integrity, role-scoped RLS, identity guards, and content-free audit metadata.
-- Added protected `/ai-employees/[id]/knowledge` CRUD UI. It clearly states that Nexa does not upload, crawl, embed, or secretly ingest files; draft entries are excluded until the owner explicitly marks them verified.
+- Added protected `/ai-employees/[id]/knowledge` CRUD UI. It clearly states that DEXYBOR does not upload, crawl, embed, or secretly ingest files; draft entries are excluded until the owner explicitly marks them verified.
 - Verified FAQs can produce a deterministic bounded draft in the safe sandbox and WhatsApp draft pipeline without calling an AI provider. Other verified entries enter the existing bounded untrusted-data provider context; unverified entries never enter either path.
 - The migration and UI remain fail-closed behind `KNOWLEDGE_V0_ENABLED=false` until the canonical migration and two-account Owner/Operator/Viewer/cross-workspace tests pass in a dedicated Supabase project.
 
@@ -104,9 +104,9 @@ All four app surfaces under `/dashboard` and `/ai-employees` are protected twice
 
 ## Stabilization completed in code (local Supabase gate)
 
-- Pinned the official stable Supabase CLI at exact version `2.116.0` in the project lockfile and initialized a committed `supabase/config.toml` with Nexa's local Postgres 17/auth defaults.
+- Pinned the official stable Supabase CLI at exact version `2.116.0` in the project lockfile and initialized a committed `supabase/config.toml` with DEXYBOR's local Postgres 17/auth defaults.
 - Added `npm run verify:supabase:local`. It refuses any checkout containing a hosted-project link, requires a running Docker engine, starts local Postgres, applies the canonical chain twice with no seed, runs database lint, and lists local migration history.
-- Added static contract tests so the CLI cannot silently float, local auth remains aligned to Nexa's 12-character password rule, and remote flags/commands cannot enter the verifier unnoticed.
+- Added static contract tests so the CLI cannot silently float, local auth remains aligned to DEXYBOR's 12-character password rule, and remote flags/commands cannot enter the verifier unnoticed.
 - The current machine does not have Docker installed, so the actual two-reset database proof remains honestly blocked. No Supabase project was linked and no hosted database was touched.
 
 ## Stabilization completed (SSR slice)

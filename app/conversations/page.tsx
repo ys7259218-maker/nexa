@@ -51,7 +51,7 @@ function TriageFilterChip({ filter, active }: { filter: ConversationTriageFilter
   );
 }
 
-export const metadata: Metadata = { title: "Conversations | Nexa AI" };
+export const metadata: Metadata = { title: "Conversations | DEXYBOR AI" };
 
 export default async function ConversationsPage({ searchParams }: ConversationsPageProps) {
   const user = await requireAuthenticatedUser();

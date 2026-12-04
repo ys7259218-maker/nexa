@@ -5,7 +5,7 @@ import { requireAuthenticatedUser } from "@/lib/auth";
 import { maskWhatsAppId } from "@/lib/conversations";
 import { parseWebhookStatusFilter, webhookStatusLabel, type LedgerEvent, type WebhookEventStatusFilter } from "@/lib/webhookLedger";
 
-export const metadata: Metadata = { title: "Webhook ledger | Nexa AI" };
+export const metadata: Metadata = { title: "Webhook ledger | DEXYBOR AI" };
 
 type LedgerPageProps = {
   searchParams: Promise<{ status?: string }>;

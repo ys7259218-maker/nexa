@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "AI Employees for Small Business | Nexa AI",
+  title: "AI Employees for Small Business | DEXYBOR AI",
   description:
-    "Nexa AI is a business operating system for small businesses. Configure AI employees, connect your Google Calendar, and handle customer conversations from one inbox.",
+    "DEXYBOR AI is a business operating system for small businesses. Configure AI employees, connect your Google Calendar, and handle customer conversations from one inbox.",
 };
 
 const CAPABILITIES = [
@@ -23,9 +23,9 @@ const CAPABILITIES = [
 ];
 
 const GOOGLE_CALENDAR_POINTS = [
-  "Nexa AI requests exactly one Google permission: calendar.events.owned — view and edit only the events you created or that are shared with you.",
+  "DEXYBOR AI requests exactly one Google permission: calendar.events.owned — view and edit only the events you created or that are shared with you.",
   "Access is granted by you, through Google's own consent screen, for your own Google account. You can revoke it at any time from your Google Account permissions page.",
-  "Nexa AI never reads your email, contacts, other calendars, or events you do not own.",
+  "DEXYBOR AI never reads your email, contacts, other calendars, or events you do not own.",
   "The data is used for one purpose: showing your business upcoming appointments and preventing scheduling conflicts while replying to customers.",
   "Tokens are stored encrypted, server-side, behind role-based access control, and are never exposed to the browser.",
 ];
@@ -35,7 +35,7 @@ export default function Home() {
     <main className="min-h-screen bg-zinc-950 text-zinc-200">
       <div className="mx-auto max-w-4xl px-5 py-12 sm:py-16">
         <header className="flex flex-wrap items-center justify-between gap-4">
-          <p className="text-lg font-bold text-white">Nexa AI</p>
+          <p className="text-lg font-bold text-white">DEXYBOR AI</p>
           <nav aria-label="Account" className="flex items-center gap-5 text-sm">
             <Link href="/login" className="text-zinc-300 hover:text-cyan-300">
               Sign in
@@ -54,7 +54,7 @@ export default function Home() {
             Run your customer conversations with AI employees
           </h1>
           <p className="mt-5 max-w-2xl text-lg leading-8 text-zinc-300">
-            Nexa AI is a business operating system that helps small businesses manage customer-facing
+            DEXYBOR AI is a business operating system that helps small businesses manage customer-facing
             work from one inbox. You configure AI employees, connect the channels your customers already
             use, and keep every reply under your review before it is sent.
           </p>
@@ -62,7 +62,7 @@ export default function Home() {
 
         <section aria-labelledby="capabilities" className="mt-14">
           <h2 id="capabilities" className="text-2xl font-semibold text-white">
-            What Nexa AI does
+            What DEXYBOR AI does
           </h2>
           <div className="mt-6 grid gap-5 sm:grid-cols-3">
             {CAPABILITIES.map((item) => (

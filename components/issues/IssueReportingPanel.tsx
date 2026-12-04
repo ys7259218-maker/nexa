@@ -42,7 +42,7 @@ export default function IssueReportingPanel({ workspaceId, initialReports }: { w
   }
 
   return <div className="space-y-6">
-    <Card className="space-y-4 border-amber-900/60 bg-amber-950/10"><h2 className="text-xl font-semibold">Share only what is necessary</h2><p className="text-zinc-300">Do not include passwords, access tokens, phone numbers, customer messages, request URLs, cookies, headers, environment values, logs, or stack traces. Nexa does not attach them automatically and this form has no hidden telemetry.</p></Card>
+    <Card className="space-y-4 border-amber-900/60 bg-amber-950/10"><h2 className="text-xl font-semibold">Share only what is necessary</h2><p className="text-zinc-300">Do not include passwords, access tokens, phone numbers, customer messages, request URLs, cookies, headers, environment values, logs, or stack traces. DEXYBOR does not attach them automatically and this form has no hidden telemetry.</p></Card>
     <Card className="space-y-5">
       <div><h2 className="text-2xl font-bold">New issue report</h2><p className="mt-1 text-zinc-400">Category, title, and description are the only report content saved.</p></div>
       <form onSubmit={submit} className="grid gap-4" aria-busy={busy} aria-describedby={message ? "issue-report-feedback" : undefined}>

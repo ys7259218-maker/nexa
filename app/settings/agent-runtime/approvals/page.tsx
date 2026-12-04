@@ -11,7 +11,7 @@ import { listVisibleAgentTasks } from "@/lib/agent/queries";
 import { requireAuthenticatedUser } from "@/lib/auth";
 import { createSupabaseServerClient } from "@/lib/supabase/server";
 
-export const metadata: Metadata = { title: "Agent approvals | Nexa AI" };
+export const metadata: Metadata = { title: "Agent approvals | DEXYBOR AI" };
 
 function statusCard(title: string, lines: readonly string[]) {
   return (

@@ -32,7 +32,7 @@
 
 ## Public landing page + verifiable domain (2026-10-04)
 
-- The production home page is now a public landing page (no login wall) that describes Nexa AI, names the `calendar.events.owned` scope, explains how Google Calendar data is used, and links Privacy Policy, Terms, and Data Deletion. Onboarding moved to `/welcome`.
+- The production home page is now a public landing page (no login wall) that describes DEXYBOR AI, names the `calendar.events.owned` scope, explains how Google Calendar data is used, and links Privacy Policy, Terms, and Data Deletion. Onboarding moved to `/welcome`.
 - The privacy policy now discloses Google Calendar data collection, the single scope, consent and revocation, encrypted server-side storage, and no third-party sharing.
 - `nexaaicom.website` is attached to the Vercel production project (apex `A 76.76.21.21`, `www CNAME cname.vercel-dns.com`) because Google cannot ownership-verify a `*.vercel.app` home page. Remaining: Search Console ownership verification, repointing the OAuth branding fields to the new domain, and resubmission. 1 test added. **679** unit tests after CI.
 
@@ -152,7 +152,7 @@
 
 - `codex/action-proposal-boundary-v1` registers five additional safety checks: **559** unit tests expected on the branch, pending GitHub CI verification. The 554-test closed-beta production checkpoint below remains the verified `main` result. This branch does not book appointments, send messages, or activate AI.
 
-# Nexa — Go-Live Runbook (Free-Tier First)
+# DEXYBOR — Go-Live Runbook (Free-Tier First)
 
 > **Verified closed-beta production checkpoint (2026-09-22):**
 > - `main` includes the production-readiness reconciliation from PR #193; its exact reviewed head passed the repository gates with **554** unit tests, GitHub CI, all PR Vercel checks, and zero audit vulnerabilities.

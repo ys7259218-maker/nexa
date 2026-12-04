@@ -8,7 +8,7 @@ import AppLayout from "@/components/layout/AppLayout";
 import Card from "@/components/ui/Card";
 import { requireAuthenticatedUser } from "@/lib/auth";
 
-export const metadata: Metadata = { title: "Outbound readiness | Nexa AI" };
+export const metadata: Metadata = { title: "Outbound readiness | DEXYBOR AI" };
 
 export default async function OutboundReadinessPage() {
   await requireAuthenticatedUser();

@@ -234,7 +234,7 @@ test("voice, phone, and legacy knowledge settings avoid alerts and expose feedba
     assert.match(source, /aria-busy=\{saving\}/);
   }
 
-  assert.match(files[2], /Metadata only: Nexa does not crawl, upload, index, or retrieve/);
+  assert.match(files[2], /Metadata only: DEXYBOR does not crawl, upload, index, or retrieve/);
   assert.match(files[2], /saved as metadata only/);
 });
 
@@ -1441,18 +1441,18 @@ test("busy labels use a single ellipsis character instead of three dots", () => 
 test("not-found page matches the app theme, single heading, and offers a way home", () => {
   const notFound = readRepositoryFile("app/not-found.tsx");
 
-  assert.match(notFound, /export const metadata: Metadata = \{[\s\S]*?title: "Page Not Found \| Nexa AI"/);
+  assert.match(notFound, /export const metadata: Metadata = \{[\s\S]*?title: "Page Not Found \| DEXYBOR AI"/);
   assert.match(notFound, /className="flex min-h-screen/);
   assert.doesNotMatch(notFound, /<h2|<h3/);
-  assert.match(notFound, /<Link[\s\S]*?href="\/"[\s\S]*?Back to Nexa/);
+  assert.match(notFound, /<Link[\s\S]*?href="\/"[\s\S]*?Back to DEXYBOR/);
 });
 
 test("workspace sidebar brand stays out of the heading hierarchy", () => {
   const sidebar = readRepositoryFile("components/dashboard/Sidebar.tsx");
 
   assert.doesNotMatch(sidebar, /<h1/);
-  assert.match(sidebar, /Nexa\s*<\/p>/);
-  assert.doesNotMatch(sidebar, /<h1[^/]*Nexa/);
+  assert.match(sidebar, /DEXYBOR\s*<\/p>/);
+  assert.doesNotMatch(sidebar, /<h1[^/]*DEXYBOR/);
 });
 
 test("every loading shell declares an accessible busy region", () => {
@@ -1496,7 +1496,7 @@ test("every loading shell keeps the authenticated chrome", () => {
   }
 });
 
-test("primary pages expose a page-specific Nexa AI metadata title", () => {
+test("primary pages expose a page-specific DEXYBOR AI metadata title", () => {
   const pages: Array<[string, string]> = [
     ["app/page.tsx", "AI Employees for Small Business"],
     ["app/welcome/page.tsx", "Welcome"],
@@ -1519,7 +1519,7 @@ test("primary pages expose a page-specific Nexa AI metadata title", () => {
   ];
 
   for (const [file, title] of pages) {
-    assert.match(readRepositoryFile(file), new RegExp(`export const metadata: Metadata = \\{[\\s\\S]*?title: "${title} \\| Nexa AI"[\\s\\S]*?\\};`));
+    assert.match(readRepositoryFile(file), new RegExp(`export const metadata: Metadata = \\{[\\s\\S]*?title: "${title} \\| DEXYBOR AI"[\\s\\S]*?\\};`));
   }
 });
 
@@ -1578,7 +1578,7 @@ test("global search is reachable, wired, and never disabled", () => {
 assert.doesNotMatch(header, /Global search \(coming later\)/);
   assert.doesNotMatch(header, /Search — coming later/);
 
-  assert.match(page, /export const metadata: Metadata = \{ title: "Search \| Nexa AI" \}/);
+  assert.match(page, /export const metadata: Metadata = \{ title: "Search \| DEXYBOR AI" \}/);
   assert.match(page, /searchParams: Promise<\{ q\?: string \| string\[\] \}>/);
   assert.match(page, /await searchParams/);
   assert.match(page, /requireAuthenticatedUser\(\)/);
@@ -1606,7 +1606,7 @@ test("notifications are real: page, shell, badge, and sidebar entry", () => {
   const sidebar = readRepositoryFile("components/dashboard/Sidebar.tsx");
   const dashboardPage = readRepositoryFile("app/dashboard/page.tsx");
 
-  assert.match(pageSource, /export const metadata: Metadata = \{ title: "Notifications \| Nexa AI" \}/);
+  assert.match(pageSource, /export const metadata: Metadata = \{ title: "Notifications \| DEXYBOR AI" \}/);
   assert.match(pageSource, /requireAuthenticatedUser\(\)/);
   assert.match(pageSource, /<AppLayout>/);
   assert.match(pageSource, /<h1 className="text-4xl font-bold">Notifications<\/h1>/);

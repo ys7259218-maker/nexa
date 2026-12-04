@@ -13,7 +13,7 @@ export function LegalPage({
     <main className="min-h-screen bg-zinc-950 px-5 py-12 text-zinc-200">
       <article className="mx-auto max-w-3xl rounded-2xl border border-white/10 bg-zinc-900/80 p-6 shadow-2xl sm:p-10">
         <Link href="/" className="text-sm font-semibold text-cyan-400 hover:text-cyan-300">
-          ← Nexa AI
+          ← DEXYBOR AI
         </Link>
         <h1 className="mt-6 text-3xl font-bold text-white sm:text-4xl">{title}</h1>
         <p className="mt-2 text-sm text-zinc-400">Last updated: {updated}</p>

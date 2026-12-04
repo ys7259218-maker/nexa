@@ -21,7 +21,7 @@ import {
 } from "@/lib/whatsappChannels";
 import { listEmployeeAuditEvents, type AuditEvent } from "@/lib/auditEvents";
 
-export const metadata: Metadata = { title: "AI Employee | Nexa AI" };
+export const metadata: Metadata = { title: "AI Employee | DEXYBOR AI" };
 
 export default async function AIEmployeeDetailsPage({
   params,

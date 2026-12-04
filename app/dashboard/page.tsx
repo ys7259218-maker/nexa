@@ -1,4 +1,4 @@
-﻿import type { Metadata } from "next";
+import type { Metadata } from "next";
 import Dashboard from "@/components/dashboard/Dashboard";
 import { requireAuthenticatedUser } from "@/lib/auth";
 import { createSupabaseServerClient } from "@/lib/supabase/server";
@@ -6,7 +6,7 @@ import { getDashboardSnapshot } from "@/lib/dashboard";
 import { getNotifications } from "@/lib/notifications";
 import { getWorkspaceSafetyState } from "@/lib/workspaceSafety";
 
-export const metadata: Metadata = { title: "Dashboard | Nexa AI" };
+export const metadata: Metadata = { title: "Dashboard | DEXYBOR AI" };
 
 export default async function DashboardPage() {
   const user = await requireAuthenticatedUser();

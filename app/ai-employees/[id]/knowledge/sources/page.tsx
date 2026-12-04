@@ -9,7 +9,7 @@ import { getAIEmployee, type AIEmployee } from "@/lib/aiEmployees";
 import { isValidKnowledgeSourceId, listKnowledgeSourceDeletionReceipts, listKnowledgeSources, type KnowledgeSource, type KnowledgeSourceDeletionReceipt } from "@/lib/knowledgeSources";
 import { createSupabaseServerClient } from "@/lib/supabase/server";
 
-export const metadata: Metadata = { title: "Knowledge Sources | Nexa AI" };
+export const metadata: Metadata = { title: "Knowledge Sources | DEXYBOR AI" };
 
 export default async function KnowledgeSourcesPage({ params }: { params: Promise<{ id: string }> }) {
   await requireAuthenticatedUser();

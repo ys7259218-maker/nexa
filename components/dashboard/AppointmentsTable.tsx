@@ -25,7 +25,7 @@ export default function AppointmentsTable({ appointments }: AppointmentsTablePro
 
       {appointments.length === 0 ? (
         <p role="status" className="text-zinc-500 rounded-xl border border-zinc-800 bg-zinc-900 p-5">
-          No appointment records. Nexa cannot create bookings yet; verified records will appear here after a booking integration is added.
+          No appointment records. DEXYBOR cannot create bookings yet; verified records will appear here after a booking integration is added.
         </p>
       ) : (
         <ul aria-labelledby="appointments-heading" className="space-y-4 list-none p-0">
